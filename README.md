@@ -372,6 +372,7 @@ Tools that generate commit messages and PR descriptions from diffs:
 - [git-lrc](https://github.com/HexmosTech/git-lrc) - Free, unlimited AI code reviews that run on every commit.
 - [GitBrain](https://gitbrain.dev/) — Git client that splits changes and generates commit messages using OpenAI.
 - [GitButler](https://gitbutler.com/) — Git client for simultaneous branches on top of your existing workflow. Defaults to OpenAI, can be changed to Perplexity for generating conventional commit messages.
+- [ShipGuard](https://github.com/agenticcli/shipguard) - Open source security scanner that coding agents run before every push. A real leaked key stops the push; open routes and unsigned payment webhooks are listed as warnings.
 
 ### Documentation Generation
 
